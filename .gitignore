@@ -3,6 +3,7 @@
 behat.yml
 build
 composer.lock
+patches.lock.json
 docker-compose.*.yml
 grumphp.yml
 node_modules
